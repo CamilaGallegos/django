@@ -1,0 +1,5 @@
+Django
+psycopg
+dj-rest-auth
+djangorestframework
+# djangorestframework-jet  # Package not found, commented out
